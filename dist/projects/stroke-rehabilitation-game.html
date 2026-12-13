@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gaitway Arcade is an experience designed to aid in stroke rehabilitation focused on balance and gait.">
+  <title>Gaitway Arcade | Ella Gault</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="wordmark" href="../index.html">Ella Gault</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu" data-menu-button>Menu</button>
+      <ul class="nav-links" id="main-menu" data-nav-links><li><a href="../index.html#about">About</a></li><li><a href="../index.html#work">Work</a></li><li><a href="mailto:ella.dgault04@gmail.com">Contact</a></li></ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell">
+    <header class="project-hero">
+      <div class="project-hero__copy">
+        <p class="eyebrow">User research · UX design · production</p>
+        <h1>Gaitway Arcade</h1>
+        <p class="lede">A simple arcade style collection with minigames designed using captury motion capture system to aid in stroke rehabilitation for balance and gait.</p>
+      </div>
+      <div class="project-hero__media">
+        <div class="hero-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/RljFqQMiziA" title="Gaitway Arcade project overview" loading="eager" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </header>
+
+    <div class="project-facts" aria-label="Project details">
+      <div><p>Role</p><strong>User Researcher, UX Designer, Producer</strong></div>
+      <div><p>Time</p><strong>Spring 2025–Present</strong></div>
+      <div><p>Classes</p><strong>Games for Good and Advanced Games for Good</strong></div>
+      <div><p>Tools</p><strong>Miro, Unity, Captury markerless motion capture</strong></div>
+    </div>
+
+    <div class="case-study">
+      <div class="case-study__content">
+        <section class="content-section" id="overview">
+          <p class="section-kicker">Overview</p>
+          <h2>Designing for balance and gait rehabilitation</h2>
+          <p>Gaitway Arcade is a project that connected Arts and Entertainment Technologies faculty with Kinesiology faculty to make an experience to aid in stroke rehabilitation focused on balance and gait.</p>
+          <blockquote><p>How can transparent game design be used to support individuals who have experienced stroke in physical therapy focused on balance and gait rehabilitation while providing meaningful data to their clinical team?</p></blockquote>
+        </section>
+
+        <section class="content-section" id="spring-2025">
+          <p class="section-kicker">Spring 2025 · UX Research and Design</p>
+          <h2>Researching the people and clinical context</h2>
+          <p>I started the semester by doing research on how stroke affected individuals, their families, and what data our clinical partner would need. This process included literature reviews, finding first-person accounts, and three semi-structured interviews with individuals who have experienced stroke, their loved ones, and our clinical partner.</p>
+          <figure class="miro-figure">
+            <div class="miro-embed">
+              <iframe src="https://miro.com/app/live-embed/uXjVLpn6BBk=/" title="Gaitway Arcade first-semester Miro research board" loading="lazy" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+            </div>
+            <figcaption>Explore our board</figcaption>
+          </figure>
+          <p class="embed-fallback">If the board does not load, <a href="https://miro.com/app/board/uXjVLpn6BBk=/?share_link_id=958935777251" target="_blank" rel="noopener noreferrer">open the first-semester Miro board in a new tab</a>.</p>
+          <div class="media-grid media-grid--two">
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/persona-ideation.png" width="1558" height="1282" alt="Miro board with sticky notes exploring demographics, technology use, challenges, interests, personal stories, and time since stroke for two possible user personas.">
+              <figcaption>Group persona ideation</figcaption>
+            </figure>
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/user-interview.png" width="1556" height="702" alt="Six people seated around an office table during a semi-structured user interview.">
+              <figcaption>Image from one user interview</figcaption>
+            </figure>
+          </div>
+          <figure class="artifact-figure artifact-figure--spaced">
+            <img src="../assets/images/gaitway-arcade/stroke-persona.png" width="1558" height="1144" alt="Persona board for Heather Franklin describing her goals, demographics, relationship with technology, challenges, and habits.">
+            <figcaption>Persona for an individual who has experienced stroke</figcaption>
+          </figure>
+          <p>With a substantial amount of research conducted, the next task was to design and implement games using our players’ movements.</p>
+          <p>Controls had to be physical therapy exercises that were clinically proven to aid in stroke rehabilitation, including hip abductions, weight shifts, walking, and single-leg lifts.</p>
+        </section>
+
+        <section class="content-section" id="fishing-game">
+          <p class="section-kicker">Design and game mechanics</p>
+          <h2>A movement-controlled fishing game</h2>
+          <p>Halfway through the semester, we split into teams to work on individual games. I was on a team making a fishing game.</p>
+          <figure class="artifact-figure artifact-figure--spaced">
+            <img src="../assets/images/gaitway-arcade/fishing-design-plan.png" width="1562" height="578" alt="Fishing game design plan showing a gameplay loop from starting the game and spawning fish through movement-controlled casting, hook positioning, catching a fish, and retracting the line.">
+            <figcaption>Fishing game design plan</figcaption>
+          </figure>
+          <ul class="detail-list">
+            <li>Maintaining specific physical therapy poses—which directly correlate with balance training—determines the casting distance of the fishing line.</li>
+            <li>If the player alters their physical posture mid-cast, the line resets without catching anything, requiring them to try again.</li>
+            <li>Holding a position for too long causes the line to cast past the target area, prompting a reset of the current attempt.</li>
+            <li>Line casting is controlled by targeted movement exercises, including shallow squats and standing hip abductions.</li>
+            <li>Once the line is successfully placed, fish are automatically reeled in.</li>
+            <li>Players can view their caught collection in an inventory menu, which displays uncollected species as gray silhouette previews.</li>
+          </ul>
+          <div class="video-embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/RboQqbkVmU8" title="Gaitway Arcade fishing game prototype" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <p>At this point the semester was coming to a close. This was the first semester the project had existed, so the substantial amount of time we spent researching, although necessary, limited the amount of time we had to work on our games. Our team and a couple of others ended the semester with a broken prototype.</p>
+          <p>I ended this semester with a profound appreciation for research and how it helps us design with empathy.</p>
+        </section>
+
+        <section class="content-section" id="spring-2026">
+          <p class="section-kicker">Spring 2026 · UX Research and Production</p>
+          <h2>Preparing for human-subjects testing</h2>
+          <p>This spring semester was focused on balancing and polishing the games to get them ready for human-subjects testing and IRB approval. The game I had worked on was cut from the overall experience, but this meant I got to focus more on what I loved most about the project: research.</p>
+          <p>Just when this semester got started, our professor had to unexpectedly go from being in person to being online. While unanticipated, we were able to pivot the best we could. The tech lead from the previous year helped teams balance and polish their games, and our department head stepped in to supervise in-person class as necessary.</p>
+          <figure class="miro-figure">
+            <div class="miro-embed">
+              <iframe src="https://miro.com/app/live-embed/uXjVGSACdto=/" title="Gaitway Arcade second-semester Miro research board" loading="lazy" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+            </div>
+            <figcaption>Explore our board</figcaption>
+          </figure>
+          <p class="embed-fallback">If the board does not load, <a href="https://miro.com/app/board/uXjVGSACdto=/?share_link_id=768507520321" target="_blank" rel="noopener noreferrer">open the second-semester Miro board in a new tab</a>.</p>
+          <p>Most of my work started as writing consent forms, paying special attention to language, and reworking our semi-structured interview questions and protocol.</p>
+          <div class="media-grid media-grid--stacked">
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/semester-documents.png" width="2316" height="694" alt="Wide Miro board showing multiple drafts of project research documents with highlighted edits across iterations.">
+              <figcaption>Documents prepared at the start of the semester</figcaption>
+            </figure>
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/irb-submission-drafts.png" width="1560" height="1296" alt="Miro board titled IRB Submission Draft with documents for the study framework, procedures, consent language, and data management.">
+              <figcaption>IRB submission drafts</figcaption>
+            </figure>
+          </div>
+          <p>The way our research was being conducted had to slightly change. In the first semester, our semi-structured interviews could be conversational, and we were able to cast a wide net in terms of hobbies and interests so we could make an experience tailored to the needs of our audience. Now the questions had to be narrow and relevant to the research itself. We needed to anticipate any question we could ask without probing in order to get our IRB submission approved.</p>
+          <div class="media-grid media-grid--two">
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/first-semester-interview-guide.png" width="1536" height="1272" alt="Excerpt from the first-semester interview guide with broad questions about daily routines, hobbies, entertainment, favorite places, and free time.">
+              <figcaption>First-semester semi-structured interview</figcaption>
+            </figure>
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/second-semester-interview-guide.png" width="1404" height="948" alt="Excerpt from the second-semester interview guide with focused questions about balance, walking, physical therapy routines, progress, and preferences.">
+              <figcaption>Second-semester semi-structured interview</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="content-section" id="playtesting">
+          <p class="section-kicker">Playtesting</p>
+          <h2>Planning an accessible research session</h2>
+          <p>Getting IRB approval took longer than expected, so while we waited we conducted playtests with people outside of our target audience. These playtests followed a think-aloud protocol structure.</p>
+          <div class="media-grid media-grid--stacked">
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/technical-playtest.png" width="1554" height="866" alt="Technical playtest showing a participant in the motion-capture room alongside the tracked skeleton and game view.">
+              <figcaption>Early technical playtest</figcaption>
+            </figure>
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/playtest-notes.png" width="1484" height="1302" alt="Playtest notes documenting calibration, instructions, physical exertion, enjoyment, navigation, and accessibility observations.">
+              <figcaption>Playtest notes</figcaption>
+            </figure>
+          </div>
+          <p>With only a couple weeks left in our semester, we received IRB approval. There was one problem: our professor was still unable to return to campus.</p>
+          <p>I was trusted with coming up with a structure to guide two groups of playtesters through the experience in a way that made them feel comfortable. My main job was making sure the right people were in the right places at the right time with everything they needed.</p>
+          <div class="media-grid media-grid--three">
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/building-layout-plan.jpg" width="4032" height="3024" alt="Handwritten building layout and room assignment planning diagram for the playtest session.">
+              <figcaption>Building layout and room assignments</figcaption>
+            </figure>
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/team-information-plan.jpg" width="4032" height="3024" alt="Handwritten notes planning team roles, consent forms, interview flow, communication, and participant support.">
+              <figcaption>Team and participant information needs</figcaption>
+            </figure>
+            <figure class="artifact-figure">
+              <img src="../assets/images/gaitway-arcade/session-materials-plan.jpg" width="4032" height="3024" alt="Handwritten planning notes covering buddies, food, consent, transportation, and participant support.">
+              <figcaption>Scripts, forms, and communication plan</figcaption>
+            </figure>
+          </div>
+          <p>This process taught me a lot about management and all the little things that go into planning a playtest session like this.</p>
+          <ul class="detail-list">
+            <li>Our building is not the most accessible, and we needed to get an elevator key to avoid making our playtesters walk up stairs unnecessarily.</li>
+            <li>We didn’t want our playtesters to feel watched, so we needed to limit the number of students in the motion capture lab and stream into Zoom so others could watch and take notes from another room.</li>
+            <li>We needed to have a chair in the motion capture lab so the playtester could use it for support. The chair could not have wheels, and clothing could not rest on it.</li>
+            <li>Our professor had to stream in remotely, so every room had to stream into Zoom. One person in each room had headphones in to discreetly follow our professor’s instructions if something needed to change.</li>
+            <li>Our floor did not have accessible bathrooms. To remedy this, I would stand guard outside of the bathroom our playtester needed.</li>
+            <li>We needed to have someone willing to step in if a playtester fell over.</li>
+            <li>The strengths and personality of each team member needed to be taken into account so their role matched their strengths.</li>
+          </ul>
+        </section>
+
+        <section class="content-section" id="findings">
+          <p class="section-kicker">Preliminary findings</p>
+          <h2>What we learned from two sessions</h2>
+          <p>Sharing images from these sessions would be a violation of consent forms. However, I can briefly share some preliminary findings from our two sessions.</p>
+          <ul class="findings-list">
+            <li><strong>The system was enjoyable and motivating.</strong> In our second playtesting session, the caregiver for the individual who had experienced stroke said he’d never seen his wife so focused on getting the movements right.</li>
+            <li><strong>The system had been calibrated to able-bodied individuals.</strong> This made some minigames extremely difficult for our playtesters and was experienced in both test sessions.</li>
+            <li><strong>The support chair needed improvement.</strong> The chair hurt a playtester’s hand during the second session.</li>
+            <li><strong>Overall, the games and system were well received.</strong></li>
+          </ul>
+        </section>
+
+        <section class="content-section" id="status">
+          <p class="section-kicker">Current status</p>
+          <h2>Continuing as a senior producer</h2>
+          <p>My work on this phase of the project is done. However, I have continued to work with the class as a senior producer. This semester I supported two teams focused on making new experiences.</p>
+          <p>One group worked with the same clinical partner and made a new game focused on stroke rehabilitation. Using our research as a starting point, they made a game focused on narrative and supporting the individual while using minigames with multiple exercises as controls.</p>
+          <p>The other group had a different clinical partner focused on HIV prevention, awareness, and support. Next semester I will continue to work with these teams as they prepare their own projects for IRB submission.</p>
+        </section>
+      </div>
+    </div>
+
+    <nav class="project-pagination" aria-label="Project navigation"><a href="../index.html#work">All projects</a><a href="student-advocacy-extension.html">Next: Student advocacy extension</a></nav>
+  </main>
+  <footer class="site-footer"><div class="page-shell footer-inner"><p>© <span data-year></span> Ella Gault</p><a href="mailto:ella.dgault04@gmail.com">ella.dgault04@gmail.com</a></div></footer>
+  <div class="scroll-progress" role="progressbar" aria-label="Page reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-scroll-progress>
+    <div class="scroll-progress__bar" data-scroll-progress-bar></div>
+  </div>
+</body>
+</html>

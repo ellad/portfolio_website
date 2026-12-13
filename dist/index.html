@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio focused on accessible and adaptive technology, human-computer interaction, and design.">
+  <title>Ella Gault | User Research and Design</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="wordmark" href="index.html">Ella Gault</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu" data-menu-button>Menu</button>
+      <ul class="nav-links" id="main-menu" data-nav-links><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="mailto:ella.dgault04@gmail.com">Contact</a></li></ul>
+    </nav>
+  </header>
+  <main id="main-content" class="page-shell">
+    <section class="intro" id="about" aria-labelledby="about-title" data-about data-expanded="false">
+      <div class="hero-animation" id="hero-animation" aria-hidden="true"></div>
+      <div class="intro-summary" data-about-summary>
+        <h1 id="about-title">Ella Gault</h1>
+        <p>User Research and Design</p>
+      </div>
+      <div class="intro-details" id="about-details" aria-hidden="true" data-about-details inert>
+        <div class="portrait-panel">
+          <img class="portrait-image" src="assets/images/ella-gault-portrait.png" width="800" height="1000" alt="Ella Gault smiling in front of the Prague cityscape.">
+        </div>
+        <div class="about-panel">
+          <p class="eyebrow">User Research and Design</p>
+          <h2>Ella Gault</h2>
+          <div class="about-copy">
+            <p>Hi! My name is Ella. I am an aspiring user researcher and designer from Texas. My special area of interest is accessibility, whether it is making products and technology more accessible or using technology to help people make their world more accessible.</p>
+            <p><strong>Fun facts about me:</strong> I am a drone show designer, a musician, and I rowed for a semester.</p>
+            <p><strong>Contact me:</strong> <a href="mailto:ella.dgault04@gmail.com">ella.dgault04@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+      <button class="about-toggle" type="button" aria-expanded="false" aria-controls="about-details" data-about-toggle>
+        <span class="about-toggle__label">Expand About me</span>
+        <span class="about-toggle__chevron" aria-hidden="true"></span>
+      </button>
+    </section>
+    <section class="project-grid" id="work" aria-label="Selected projects">
+      <a class="project-card" href="projects/stroke-rehabilitation-game.html"><div><p class="project-type">User research · UX design · production</p><h2>Gaitway Arcade</h2><p>A simple arcade style collection with minigames designed using captury motion capture system to aid in stroke rehabilitation for balance and gait.</p></div><span class="project-card__prompt">View project</span></a>
+      <a class="project-card" href="projects/student-advocacy-extension.html"><div><p class="project-type">Design project</p><h2>Student advocacy extension</h2><p>A Chrome extension designed to help students advocate for themselves.</p></div><span class="project-card__prompt">View project</span></a>
+      <a class="project-card" href="projects/cad-stool.html"><div><p class="project-type">Individual project</p><h2>CAD stool</h2><p>A stool designed with CAD and assembled by hand.</p></div><span class="project-card__prompt">View project</span></a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="page-shell footer-inner"><p>© <span data-year></span> Ella Gault</p><a href="mailto:ella.dgault04@gmail.com">ella.dgault04@gmail.com</a></div></footer>
+</body>
+</html>
